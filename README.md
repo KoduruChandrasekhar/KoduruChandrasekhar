@@ -110,7 +110,7 @@ PDFs → explainable credit decision: XGBoost + exact SHAP, GST fraud graph, com
 <b>Cited Q&A over SEC 10-K filings</b><br/>
 Hybrid search + re-ranking: <b>MRR 0.915</b>, hit rate 1.0 on 40 questions; <b>163 tests</b> in CI<br/><br/>
 <code>Python</code> <code>ChromaDB</code> <code>BM25</code> <code>Gemini</code><br/>
-<sub><a href="https://github.com/KoduruChandrasekhar/RAG">code</a></sub>
+<sub><a href="https://github.com/KoduruChandrasekhar/RAG">code</a> · <a href="https://filingscope.streamlit.app">live demo</a></sub>
 </td>
 </tr>
 <tr>
