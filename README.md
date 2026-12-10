@@ -1,11 +1,11 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e3a8a,100:7c3aed&height=220&section=header&text=Koduru%20Chandrasekhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Enthusiast%20%E2%80%A2%20AI%2FML%20System%20Design&descAlignY=58&descSize=19" alt="Koduru Chandrasekhar" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e3a8a,100:7c3aed&height=220&section=header&text=Koduru%20Chandrasekhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Systems%20%E2%80%A2%20LLM%20Infrastructure%20%E2%80%A2%20Applied%20ML&descAlignY=58&descSize=19" alt="Koduru Chandrasekhar" />
 </p>
 
 <p align="center">
   <a href="https://koduruchandrasekhar.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=8B5CF6&center=true&vCenter=true&width=760&lines=AI%2FML+enthusiast+building+AI%2FML+systems.;LLM+serving+%E2%80%A2+Distributed+training+%E2%80%A2+Vector+search;Agent+runtimes+%E2%80%A2+RAG+%E2%80%A2+Computer+vision;B.Tech+CSE+%40+JNTUH+%E2%80%A2+CGPA+9.48;Giving+up+is+not+in+the+blood+sirrrr+%F0%9F%A9%B8" alt="typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=8B5CF6&center=true&vCenter=true&width=760&lines=I+build+AI+systems+from+the+metal+up.;LLM+serving+%E2%80%A2+Distributed+training+%E2%80%A2+Vector+search;Agent+runtimes+%E2%80%A2+RAG+%E2%80%A2+Credit+%26+fraud+ML;B.Tech+CSE+%40+JNTUH+%E2%80%A2+CGPA+9.48;Giving+up+is+not+in+the+blood+sirrrr+%F0%9F%A9%B8" alt="typing intro" />
   </a>
 </p>
 
@@ -13,7 +13,6 @@
   <a href="https://koduruchandrasekhar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/koduru-chandrasekhar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:koduruchandrasekhar10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="Koduru_Chandrasekhar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 </p>
 
 <p align="center">
@@ -22,23 +21,30 @@
   <img src="https://img.shields.io/badge/Based%20in-Hyderabad%2C%20India-3b82f6?style=flat-square" alt="Hyderabad, India" />
 </p>
 
-<!--STATS:START-->
-<!--STATS:END-->
-
 ---
 
 ## 👋 About Me
 
-- 🤖 **AI/ML enthusiast**, interested in building solutions around **AI/ML system design**
+- 🤖 I build **AI systems end to end**: the infrastructure that serves and trains models, and the applications on top
 - 🔭 Working on LLM serving, distributed training, vector search and agent runtimes
+- 🧪 I measure before I claim: benchmarks against real baselines, ablations, and tests that run in CI
 - 🎓 B.Tech CSE @ JNTU Hyderabad · CGPA **9.48**
 - 📫 Open to AI/ML and systems internships: [koduruchandrasekhar10@gmail.com](mailto:koduruchandrasekhar10@gmail.com)
+
+<br/>
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><h2>8×</h2><sub>LLM throughput over static batching<br/><b>TokenMill</b></sub></td>
+<td align="center" width="25%"><h2>40%</h2><sub>faster than PyTorch DDP<br/><b>ShardForge</b></sub></td>
+<td align="center" width="25%"><h2>30%</h2><sub>faster than hnswlib at 0.974 recall<br/><b>HNSW-Vector-DB</b></sub></td>
+<td align="center" width="25%"><h2>0</h2><sub>lost runs in a 1,000-agent chaos test<br/><b>Durable-Agent-Runtime</b></sub></td>
+</tr>
+</table>
 
 ---
 
 ## 🏗️ AI Infrastructure
-
-<!--INFRA:START-->
 
 <table>
 <tr>
@@ -84,24 +90,30 @@ Up to <b>8x</b> the throughput of static batching on a T4, reaching <b>52–59%<
 </tr>
 </table>
 
-<!--INFRA:END-->
 
 
 ---
 
 ## 🚀 Applied AI
 
-<!--APPLIED:START-->
-
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>💹 <a href="https://github.com/KoduruChandrasekhar/RAG">Financial RAG</a></h3>
+<h3>💳 <a href="https://github.com/CodeBox-commits/CredX">CredX</a></h3>
+<b>AI credit intelligence for corporate lending · team project</b><br/>
+PDFs → explainable credit decision: XGBoost + exact SHAP, GST fraud graph, committee-ready credit memo<br/><br/>
+<code>FastAPI</code> <code>XGBoost</code> <code>Next.js</code> <code>PostgreSQL</code><br/>
+<sub><a href="https://github.com/CodeBox-commits/CredX">code</a></sub>
+</td>
+<td width="50%" valign="top">
+<h3>💹 <a href="https://github.com/KoduruChandrasekhar/RAG">FilingScope</a></h3>
 <b>Cited Q&A over SEC 10-K filings</b><br/>
-Hybrid search + re-ranking, evaluated with RAGAS and <b>118 tests</b><br/><br/>
-<code>Python</code> <code>ChromaDB</code> <code>Gemini</code><br/>
+Hybrid search + re-ranking: <b>MRR 0.915</b>, hit rate 1.0 on 40 questions; <b>163 tests</b> in CI<br/><br/>
+<code>Python</code> <code>ChromaDB</code> <code>BM25</code> <code>Gemini</code><br/>
 <sub><a href="https://github.com/KoduruChandrasekhar/RAG">code</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🚦 <a href="https://github.com/KoduruChandrasekhar/TraceNet">TraceNet</a></h3>
 <b>Multi-camera vehicle tracking · Smart India Hackathon</b><br/>
@@ -109,14 +121,21 @@ Plate reading <b>30x faster</b> (~60 ms on CPU); flags cloned plates<br/><br/>
 <code>YOLO11</code> <code>OCR</code> <code>FastAPI</code> <code>React</code><br/>
 <sub><a href="https://github.com/KoduruChandrasekhar/TraceNet">code</a> · <a href="https://tracenet-ten.vercel.app/">live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🏆 <a href="https://github.com/KoduruChandrasekhar/tcstechday">PromoForge</a></h3>
 <b>Retail promotion analytics · TCS Tech Day winner</b><br/>
 Rates promotions GO / HOLD / BLOCK on profit, stock risk and uplift<br/><br/>
 <code>Python</code> <code>FastAPI</code> <code>Next.js</code><br/>
 <sub><a href="https://github.com/KoduruChandrasekhar/tcstechday">code</a> · <a href="https://promoforge-beige.vercel.app">live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📰 <a href="https://github.com/KoduruChandrasekhar/Vividify-AI">Vividify-AI</a></h3>
+<b>Fake news detection with an honest benchmark</b><br/>
+<b>98.7%</b> accuracy after removing the "Reuters" shortcut that let models cheat; per-word explanations<br/><br/>
+<code>scikit-learn</code> <code>NLTK</code> <code>Streamlit</code><br/>
+<sub><a href="https://github.com/KoduruChandrasekhar/Vividify-AI">code</a> · <a href="https://vividify-ai.streamlit.app">live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <h3>⚛️ <a href="https://github.com/KoduruChandrasekhar/QuantaDx">QuantaDx</a></h3>
@@ -127,8 +146,6 @@ Accuracy <b>81.5% → 94.0%</b> (5-fold CV, 569 patients)<br/><br/>
 </td>
 </tr>
 </table>
-
-<!--APPLIED:END-->
 
 ---
 
@@ -167,15 +184,8 @@ How hair, ink and frame artifacts degrade 6 segmentation models on ISIC 2018 (0.
 
 ## ⚡ Live Activity
 
-<!--ACTIVITY:START-->
-<!--ACTIVITY:END-->
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=KoduruChandrasekhar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=KoduruChandrasekhar&theme=tokyo-night&hide_border=true&area=true" alt="contribution graph" />
 </p>
 
 <p align="center">
@@ -187,12 +197,6 @@ How hair, ink and frame artifacts degrade 6 segmentation models on ISIC 2018 (0.
 </p>
 
 <h3 align="center"><i>Giving up is not in the blood sirrrr 🩸</i></h3>
-
-<!--UPDATED:START-->
-
-<p align="center"><sub>Auto-updated 18 Nov 2026, 21:24 IST</sub></p>
-
-<!--UPDATED:END-->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,45:1e3a8a,100:0f172a&height=120&section=footer" alt="footer" />
