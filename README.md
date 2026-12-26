@@ -26,6 +26,7 @@
 ## 👋 About Me
 
 - 🤖 I build **AI systems end to end**: the infrastructure that serves and trains models, and the applications on top
+- 🚀 Incoming **CAO AI Innovation and Automation Intern @ Teradata** (May – Jul 2027)
 - 🔭 Working on LLM serving, distributed training, vector search and agent runtimes
 - 🧪 I measure before I claim: benchmarks against real baselines, ablations, and tests that run in CI
 - 🎓 B.Tech CSE @ JNTU Hyderabad · CGPA **9.48**
@@ -123,7 +124,7 @@ Plate reading <b>30x faster</b> (~60 ms on CPU); flags cloned plates<br/><br/>
 </td>
 <td width="50%" valign="top">
 <h3>🏆 <a href="https://github.com/KoduruChandrasekhar/tcstechday">PromoForge</a></h3>
-<b>Retail promotion analytics · TCS Tech Day winner</b><br/>
+<b>Retail promotion analytics · 2nd place, TCS Tech Day</b><br/>
 Rates promotions GO / HOLD / BLOCK on profit, stock risk and uplift<br/><br/>
 <code>Python</code> <code>FastAPI</code> <code>Next.js</code><br/>
 <sub><a href="https://github.com/KoduruChandrasekhar/tcstechday">code</a> · <a href="https://promoforge-beige.vercel.app">live demo</a></sub>
@@ -163,12 +164,13 @@ How hair, ink and frame artifacts degrade 6 segmentation models on ISIC 2018 (0.
 
 | Role | Where | When |
 | --- | --- | --- |
+| **CAO AI Innovation and Automation Intern** | Teradata | May – Jul 2027 (upcoming) |
 | **AI/ML Intern** | IICT | Jun – Jul 2026 |
 | **Technical Coordinator** | E-Cell, JNTU Hyderabad · built [ecelljntuh.vercel.app](https://ecelljntuh.vercel.app/) | 2026 – Present |
 
 ## 🏆 Achievements
 
-- 🥇 **Winning team**, TCS Tech Day Hackathon at JNTU Hyderabad (2026)
+- 🥈 **2nd place**, TCS Tech Day Hackathon at JNTU Hyderabad (2026)
 - 🥉 **3rd prize**, Paper Presentation, AIBC 2026 National Seminar
 - 📜 Machine Learning Specialization (Stanford Online) · Oracle Certified AI Foundations Associate
 
